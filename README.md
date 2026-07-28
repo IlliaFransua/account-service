@@ -1,12 +1,14 @@
 # Account Service
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![H2 Database](https://img.shields.io/badge/H2_Database-4183C4?style=for-the-badge&logo=databricks&logoColor=white)
-![MapStruct](https://img.shields.io/badge/MapStruct-F58220?style=for-the-badge)
-![Lombok](https://img.shields.io/badge/Lombok-9B30FF?style=for-the-badge)
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring" />
+  <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle" />
+  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate" />
+  <img src="https://img.shields.io/badge/H2_Database-4183C4?style=for-the-badge&logo=databricks&logoColor=white" alt="H2 Database" />
+  <img src="https://img.shields.io/badge/MapStruct-F58220?style=for-the-badge" alt="MapStruct" />
+  <img src="https://img.shields.io/badge/Lombok-9B30FF?style=for-the-badge" alt="Lombok" />
+</p>
 
 A secure REST API for a corporate payroll service, built with Spring Boot and Spring
 Security. The service manages user accounts and roles, stores and serves employee salary
